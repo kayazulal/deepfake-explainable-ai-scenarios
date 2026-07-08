@@ -1,8 +1,7 @@
 # ============================================================
 # DENEME 7: 4 Senaryo - Hibrit Yaklaşım
-# Kocaeli Üniversitesi - Lisans Bitirme Projesi
+# Kocaeli Üniversitesi - Mühendislik tasarım 2
 # Öğrenci: Zülal KAYA
-# Danışman: Doç. Dr. Alp ERTÜRK
 # ============================================================
 #
 # Deneme 6'da overfitting azaltıldı.
